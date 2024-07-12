@@ -1,0 +1,1 @@
+Welcome to the bulk_generate_japanese_vocab_frequency wiki!
